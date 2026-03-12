@@ -1,0 +1,51 @@
+body{
+    background-color: rgb(236, 152, 215);
+   display:flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 100vh;
+    font-family: helvetica;
+}
+
+.contenedor{
+    background-color: rgb(197, 82, 201);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgb(224, 12, 94);
+    width: 400px;
+    text-align: center;
+    
+}
+
+input{
+    margin: 5px;
+}
+
+button{
+    color:rgb(243, 240, 247);
+    background-color: rgb(138, 58, 204);
+    border-radius: 90px;
+    
+}
+
+
+
+.mariposa{
+    position: absolute;
+    font-size: 30px;
+    animation: volar 6s infinite linear;
+}
+
+@keyframes volar{
+    0%{
+        transform: translateY(100vh);
+        opacity:0;
+    }
+    50%{
+        opacity:1;
+    }
+    100%{
+        transform: translateY(-10vh);
+        opacity:0;
+    }
+}
